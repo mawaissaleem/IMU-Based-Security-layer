@@ -1,5 +1,7 @@
 # IMU-Based-Security-layer
 
+> **My contribution:** Built in a team of five at the Encode Club AI Hackathon in London. I developed the Naive Bayes and decision-tree classifiers for identifying the user from gyroscope and accelerometer data. Original repository and team credit: [Alihassan7212/IMU-Based-Security-layer](https://github.com/Alihassan7212/IMU-Based-Security-layer).
+
 ## Overview:
 Gyroscope and Accelerometer-Based Security introduces a unique security layer for mobile devices by leveraging the inherent sensors like gyroscope and accelerometer. These sensors capture the distinct patterns of how a user handles their phone, providing a personalized signature of device interaction. The system continuously monitors these patterns, and in the event of an unusual handling scenario (e.g., if someone other than the owner picks up the phone), it triggers security measures.
 
